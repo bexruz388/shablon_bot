@@ -1,0 +1,131 @@
+[
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "random",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "random",
+        "description": "random",
+        "detail": "random",
+        "documentation": {}
+    },
+    {
+        "label": "Bot",
+        "importPath": "aiogram",
+        "description": "aiogram",
+        "isExtraImport": true,
+        "detail": "aiogram",
+        "documentation": {}
+    },
+    {
+        "label": "Dispatcher",
+        "importPath": "aiogram",
+        "description": "aiogram",
+        "isExtraImport": true,
+        "detail": "aiogram",
+        "documentation": {}
+    },
+    {
+        "label": "types",
+        "importPath": "aiogram",
+        "description": "aiogram",
+        "isExtraImport": true,
+        "detail": "aiogram",
+        "documentation": {}
+    },
+    {
+        "label": "InlineKeyboardMarkup",
+        "importPath": "aiogram.types",
+        "description": "aiogram.types",
+        "isExtraImport": true,
+        "detail": "aiogram.types",
+        "documentation": {}
+    },
+    {
+        "label": "InlineKeyboardButton",
+        "importPath": "aiogram.types",
+        "description": "aiogram.types",
+        "isExtraImport": true,
+        "detail": "aiogram.types",
+        "documentation": {}
+    },
+    {
+        "label": "CommandStart",
+        "importPath": "aiogram.filters",
+        "description": "aiogram.filters",
+        "isExtraImport": true,
+        "detail": "aiogram.filters",
+        "documentation": {}
+    },
+    {
+        "label": "get_keyboard",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def get_keyboard(options):\n    keyboard = []\n    for i, option in enumerate(options):\n        keyboard.append([InlineKeyboardButton(text=option, callback_data=str(i))])\n    return InlineKeyboardMarkup(inline_keyboard=keyboard)\n# ❓ Savol yuborish\nasync def send_question(message: types.Message):\n    user_id = message.from_user.id\n    if not user_questions.get(user_id):\n        user_questions[user_id] = questions.copy()",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "BOT_TOKEN",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "BOT_TOKEN = \"8740315617:AAGWj_D0cZUXMrGuhi3PvI8LOxVwsMqfqto\"\nbot = Bot(token=BOT_TOKEN)\ndp = Dispatcher()\n# 🔥 ASOSIY SAVOLLAR (10 TA REAL)\nbase_questions = [\n    {\"question\": \"🚗 Svetoforning sariq chirog‘i nimani bildiradi?\",\n     \"options\": [\"Harakatni davom ettirish\", \"To‘xtashga tayyorlanish\", \"Burilish\"],\n     \"answer\": 1},\n    {\"question\": \"🛑 STOP belgisi nimani bildiradi?\",\n     \"options\": [\"Sekin o‘tish\", \"To‘liq to‘xtash\", \"Signal berish\"],",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "bot",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "bot = Bot(token=BOT_TOKEN)\ndp = Dispatcher()\n# 🔥 ASOSIY SAVOLLAR (10 TA REAL)\nbase_questions = [\n    {\"question\": \"🚗 Svetoforning sariq chirog‘i nimani bildiradi?\",\n     \"options\": [\"Harakatni davom ettirish\", \"To‘xtashga tayyorlanish\", \"Burilish\"],\n     \"answer\": 1},\n    {\"question\": \"🛑 STOP belgisi nimani bildiradi?\",\n     \"options\": [\"Sekin o‘tish\", \"To‘liq to‘xtash\", \"Signal berish\"],\n     \"answer\": 1},",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "dp",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "dp = Dispatcher()\n# 🔥 ASOSIY SAVOLLAR (10 TA REAL)\nbase_questions = [\n    {\"question\": \"🚗 Svetoforning sariq chirog‘i nimani bildiradi?\",\n     \"options\": [\"Harakatni davom ettirish\", \"To‘xtashga tayyorlanish\", \"Burilish\"],\n     \"answer\": 1},\n    {\"question\": \"🛑 STOP belgisi nimani bildiradi?\",\n     \"options\": [\"Sekin o‘tish\", \"To‘liq to‘xtash\", \"Signal berish\"],\n     \"answer\": 1},\n    {\"question\": \"🚸 Piyodalar o‘tish joyida haydovchi nima qiladi?\",",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "base_questions",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "base_questions = [\n    {\"question\": \"🚗 Svetoforning sariq chirog‘i nimani bildiradi?\",\n     \"options\": [\"Harakatni davom ettirish\", \"To‘xtashga tayyorlanish\", \"Burilish\"],\n     \"answer\": 1},\n    {\"question\": \"🛑 STOP belgisi nimani bildiradi?\",\n     \"options\": [\"Sekin o‘tish\", \"To‘liq to‘xtash\", \"Signal berish\"],\n     \"answer\": 1},\n    {\"question\": \"🚸 Piyodalar o‘tish joyida haydovchi nima qiladi?\",\n     \"options\": [\"Tezlashadi\", \"Yo‘l beradi\", \"Signal beradi\"],\n     \"answer\": 1},",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "questions",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "questions = []\nwhile len(questions) < 60:\n    for q in base_questions:\n        new_q = q.copy()\n        new_q[\"question\"] += f\" ({len(questions)+1})\"\n        questions.append(new_q)\n        if len(questions) >= 60:\n            break\n# 👤 USERGA ALOHIDA SAVOLLAR\nuser_questions = {}",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "user_questions",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "user_questions = {}\ndef get_keyboard(options):\n    keyboard = []\n    for i, option in enumerate(options):\n        keyboard.append([InlineKeyboardButton(text=option, callback_data=str(i))])\n    return InlineKeyboardMarkup(inline_keyboard=keyboard)\n# ❓ Savol yuborish\nasync def send_question(message: types.Message):\n    user_id = message.from_user.id\n    if not user_questions.get(user_id):",
+        "detail": "main",
+        "documentation": {}
+    }
+]
